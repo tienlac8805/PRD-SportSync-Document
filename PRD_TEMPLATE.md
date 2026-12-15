@@ -1,21 +1,21 @@
 # Product Requirements Document (PRD)
 
-> **Document Status:** [Draft | In Review | Approved | Archived]  
-> **Last Updated:** [Date]  
-> **Product Manager:** [Your Name]  
-> **Contributors:** [Names/Roles]
+> **Document Status:** In Review 
+> **Last Updated:** December 15, 2026  
+> **Product Manager:** Bui Tien Lac  
+> **Contributors:** Engineering Team (Van Dan), Design Team (Van Huy, Tuan), BA team (Doan Cong Viet)
 
 ---
 
 ## Executive Summary
 
-**Product Name:** [Product/Feature Name]
+**Product Name:** SportSync Platform
 
 **Problem Statement:**  
-[In 2-3 sentences, describe the core problem you're solving. Who experiences this problem and why does it matter?]
+Người chơi thể thao phong trào ở Đà Nẵng thường tìm kèo qua các nhóm Zalo/Facebook, nơi bài đăng trôi nhanh và không biết trình độ thật của nhau. Người chơi chỉ cần bình luận "+1" để giữ chỗ, không phải đặt cọc nên dễ bỏ không đến, còn chủ kèo phải ứng tiền sân trước và tự đi thu tiền từng người. Chủ sân cũng thất thoát vì ghi sổ tay dễ trùng lịch giờ tối, kèo hủy sát giờ làm mất khách, và khung giờ ban ngày vẫn tốn chi phí dù sân trống. Theo khảo sát của nhóm, 65% người được hỏi chọn bom kèo là nỗi đau lớn nhất và 48% chọn lệch trình độ. 
 
 **Proposed Solution:**  
-[In 2-3 sentences, describe your solution approach and why it's the right one.]
+SportSync là nền tảng ghép kèo và đặt sân cho Đà Nẵng. Người chơi giữ chỗ bằng cọc qua VietQR hoặc trả , được hoàn tiền nếu kèo không đủ người, và có điểm uy tín cùng thang trình độ để lọc người phù hợp. Chủ sân nhận lịch đặt trực tiếp từ app, tránh trùng lịch và lấp được các khung giờ ban ngày còn trống.
 
 **Success Metrics:**  
 - [Key metric 1 with target: e.g., "Increase user retention by 15%"]
